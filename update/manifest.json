@@ -1,9 +1,9 @@
 {
-  "version": "v99",
-  "notes": "Smoother first entry to Weathered Vaults on macOS.",
-  "winUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v99/frontier-tavern-win-v99.zip",
-  "winSha": "2080299703c9e68ae918a3f19bd747ec031af54ed5557662b47c2eb8275e2bab",
-  "macUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v99/frontier-tavern-mac-v99.zip",
-  "macSha": "60a5c311360733ca9d442e199455d79675286ebec225e321e0a1036e83c126bc",
-  "sig": "6b4jon"
+  "version": "v100",
+  "notes": "Frontier Sky with clouds and night stars, 4x MSAA + HDR, PBR walls/ground/bridge/sconces, new acoustic lute soundtrack and context ambience, Perfect Guard parries and Iron Maul cleave, Build Catalog 3D thumbnails, save overwrite/delete controls, Barmaid specialty brews, cooking/ordering/tipping fixes, and ~280 MB smaller downloads.",
+  "winUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v100/frontier-tavern-win-v100.zip",
+  "winSha": "408c815e0c3b7d6c6aef4ca9cd4d44da7f71db2f1fcad5adb91f5b159dcba97a",
+  "macUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v100/frontier-tavern-mac-v100.zip",
+  "macSha": "1bc686fc83e218a296f7f684add48cff41fe047635c2aa5269c4d8222e269ea7",
+  "sig": "17m5x91"
 }
