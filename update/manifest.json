@@ -1,9 +1,9 @@
 {
-  "version": "v100",
-  "notes": "Frontier Sky with clouds and night stars, 4x MSAA + HDR, PBR walls/ground/bridge/sconces, new acoustic lute soundtrack and context ambience, Perfect Guard parries and Iron Maul cleave, Build Catalog 3D thumbnails, save overwrite/delete controls, Barmaid specialty brews, cooking/ordering/tipping fixes, and ~280 MB smaller downloads.",
-  "winUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v100/frontier-tavern-win-v100.zip",
-  "winSha": "408c815e0c3b7d6c6aef4ca9cd4d44da7f71db2f1fcad5adb91f5b159dcba97a",
-  "macUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v100/frontier-tavern-mac-v100.zip",
-  "macSha": "1bc686fc83e218a296f7f684add48cff41fe047635c2aa5269c4d8222e269ea7",
-  "sig": "17m5x91"
+  "version": "v102",
+  "notes": "120-iteration polish pass: smarter staff & tutorials, clearer menus/icons, pause while reading, vault minimap direction, hearth & portal flames, mid-day save persistence, and full 2,980-check QA certification.",
+  "winUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v102/frontier-tavern-win-v102.zip",
+  "winSha": "1c18ab8e1b9b541ad5ae3cfeb018b115d7c083d96f91fa4ded03800db1922fc3",
+  "macUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v102/frontier-tavern-mac-v102.zip",
+  "macSha": "75296d91d7544b7a1f563a3a35f7e02e47d2703bf05d041a6023d791acacb0d0",
+  "sig": "5pdba1"
 }
