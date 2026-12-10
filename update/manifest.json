@@ -1,9 +1,9 @@
 {
-  "version": "v102",
-  "notes": "120-iteration polish pass: smarter staff & tutorials, clearer menus/icons, pause while reading, vault minimap direction, hearth & portal flames, mid-day save persistence, and full 2,980-check QA certification.",
-  "winUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v102/frontier-tavern-win-v102.zip",
-  "winSha": "1c18ab8e1b9b541ad5ae3cfeb018b115d7c083d96f91fa4ded03800db1922fc3",
-  "macUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v102/frontier-tavern-mac-v102.zip",
-  "macSha": "75296d91d7544b7a1f563a3a35f7e02e47d2703bf05d041a6023d791acacb0d0",
-  "sig": "5pdba1"
+  "version": "v103",
+  "notes": "250-iteration polish overhaul: smoother movement & cooking cues, clearer HUD/menus & Dungeon Bag shop overflow, smarter staff & livelier patrons, guest room comfort previews, Sunfire vault lighting & sweep parries, stormy night weather & pooled 3D audio, plus full 2,980-check QA certification.",
+  "winUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v103/frontier-tavern-win-v103.zip",
+  "winSha": "36f1d9fdbf3d38e255d090f07d155137bab3ec8eae84b28ccc4b36ca2127f20b",
+  "macUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v103/frontier-tavern-mac-v103.zip",
+  "macSha": "759e9775fc5ef60755e1cd2276eb65620143c26a290958196d96b106823c9bc1",
+  "sig": "vi6vym"
 }
