@@ -1,9 +1,9 @@
 {
-  "version": "v103",
-  "notes": "250-iteration polish overhaul: smoother movement & cooking cues, clearer HUD/menus & Dungeon Bag shop overflow, smarter staff & livelier patrons, guest room comfort previews, Sunfire vault lighting & sweep parries, stormy night weather & pooled 3D audio, plus full 2,980-check QA certification.",
-  "winUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v103/frontier-tavern-win-v103.zip",
-  "winSha": "36f1d9fdbf3d38e255d090f07d155137bab3ec8eae84b28ccc4b36ca2127f20b",
-  "macUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v103/frontier-tavern-mac-v103.zip",
-  "macSha": "759e9775fc5ef60755e1cd2276eb65620143c26a290958196d96b106823c9bc1",
-  "sig": "vi6vym"
+  "version": "v104",
+  "notes": "Beta v104: Fixed floor hearth fire (#221) & pantry take-one re-store (#222), plus a 100-iteration polish pass across scene anchors/VFX/audio, pantry/storage & menu re-entry safety, Day 1 onboarding/signage (scroll-safe letters, off-screen beacon pointer, softer pacing), and major iGPU 60 FPS GPU/CPU optimizations with Balanced/High/Fast graphics presets.",
+  "winUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v104/frontier-tavern-win-v104.zip",
+  "winSha": "b54746d0b1e21d7ec5ea2b21f88c4155d011a7f17fc51030cbea677c80533a54",
+  "macUrl": "https://github.com/Luminary-Analytics/frontier-tavern-site/releases/download/v104/frontier-tavern-mac-v104.zip",
+  "macSha": "8c56bbbfb378a3a8df6de77ea303417b8f31e3352a9e3cdbf64e46da0b064d70",
+  "sig": "1uy1bnp"
 }
