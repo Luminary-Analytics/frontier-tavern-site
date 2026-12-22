@@ -27,3 +27,12 @@ node tools/release/publish.mjs \
 
 Then commit + push this repo — Render redeploys and every installed copy of
 the game offers the update on its next launch.
+
+## Static deployment
+
+Run `sh build.sh` and serve only `public/`. The build copies the page, four
+screenshots and the current update manifest. The feedback service has its
+own Render root and environment. Never copy its configuration into the site.
+
+See [feedback privacy and contact](https://frontier-tavern.onrender.com/#privacy)
+and [rights and permissions](LICENSE). Please keep player reports private.

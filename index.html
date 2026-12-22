@@ -47,6 +47,10 @@
   ul.features li { padding: 6px 0 6px 26px; position: relative; color: var(--ink);
                    break-inside: avoid; }
   ul.features li::before { content: "🍺"; position: absolute; left: 0; }
+  a { color: var(--gold); text-underline-offset: 0.2em; }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+  #privacy { border-top: 1px solid var(--edge); max-width: 760px; overflow-wrap: anywhere; }
+  #privacy p + p { margin-top: 1em; }
   footer { border-top: 1px solid var(--edge); padding: 28px 24px; text-align: center;
            color: var(--dim); font-size: 0.85rem; }
   @media (max-width: 640px) { ul.features { columns: 1; } }
@@ -64,6 +68,7 @@
       <a class="btn" href="https://github.com/Luminary-Analytics/frontier-tavern-site/releases/latest" id="dl-win">Download for Windows</a>
     </div>
     <div class="note" id="ver-note">Free beta — updates itself in-game.</div>
+    <a href="#privacy">Feedback privacy &amp; contact</a>
   </div>
 </div>
 
@@ -95,6 +100,24 @@
     <div class="card"><img src="img/sunset.png" alt="Sunset over the tavern">
       <div class="body"><h3>Closing time</h3><p>Lock the door, count the coin, sleep — and greet day two.</p></div></div>
   </div>
+</section>
+
+<section id="privacy" tabindex="-1" aria-labelledby="privacy-title">
+  <h2 id="privacy-title">Feedback privacy &amp; contact</h2>
+  <p>When you send feedback in the game, Luminary Analytics uses your report to
+    investigate bugs and respond to you. Reports can include screenshots,
+    game and device details, and recent errors. Check what’s visible before you
+    send. Leave out passwords and personal information.</p>
+  <p>Our feedback service uses IP addresses to limit repeated requests. It stores
+    reports and replies in private GitHub issues and saves screenshots in the
+    private repository. Reports have no automatic expiry. Copies can remain in
+    repository history after an issue closes.</p>
+  <p>For privacy questions or a removal request, email
+    <a href="mailto:privacy@luminaryanalytics.com">privacy@luminaryanalytics.com</a>
+    with your report number if you have one. Send security concerns to
+    <a href="mailto:security@luminaryanalytics.com">security@luminaryanalytics.com</a>.</p>
+  <p>The free beta is available to play. Please ask before redistributing the game,
+    artwork or website. <a href="https://github.com/Luminary-Analytics/frontier-tavern-site/blob/main/LICENSE">Rights and permissions</a></p>
 </section>
 
 <footer>

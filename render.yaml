@@ -13,7 +13,8 @@ services:
   - type: web
     name: frontier-tavern
     runtime: static
-    staticPublishPath: ./
+    buildCommand: sh build.sh
+    staticPublishPath: ./public
     headers:
       # always revalidate so a pushed manifest/version goes live immediately;
       # unchanged files still return fast 304s
